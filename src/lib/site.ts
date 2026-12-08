@@ -1,7 +1,7 @@
 // Datos del sitio en un solo lugar: cambia aquí nombre, correo y URL.
 export const SITE = {
   name: "Trazo",
-  url: "https://ejemplo.com",
+  url: "https://trazo-eight-sandy.vercel.app",
   email: "hola@ejemplo.com",
   tagline: "Ideas que dejan trazo.",
   year: 2026,
