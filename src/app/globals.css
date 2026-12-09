@@ -1,14 +1,13 @@
 @import "tailwindcss";
 
 @theme {
-  --color-paper: #f2eee3;
-  --color-paper-2: #e8e1cf;
-  --color-ink: #16150f;
-  --color-ink-2: #24221b;
-  --color-tomate: #e4572e;
-  --color-cobalto: #2b59c3;
-  --color-mostaza: #f0b429;
-  --color-verde: #1b998b;
+  /* Paleta de marca (ver src/lib/palette.ts) */
+  --color-paper: #eae0cc; /* Crema */
+  --color-paper-2: #ded2b9; /* Crema, tinte para tarjetas */
+  --color-ink: #223843; /* Pizarra */
+  --color-arcilla: #885a5a;
+  --color-aciano: #648de5;
+  --color-acero: #6290c8;
 }
 
 @theme inline {
@@ -47,7 +46,7 @@ body {
 }
 
 ::selection {
-  background: var(--color-mostaza);
+  background: var(--color-aciano);
   color: var(--color-ink);
 }
 
@@ -173,7 +172,7 @@ html.js [data-reveal].is-in {
     background: var(--c);
     color: var(--t);
     transform: translateY(-12px);
-    box-shadow: 0 26px 50px -26px rgb(22 21 15 / 0.55);
+    box-shadow: 0 26px 50px -26px rgb(34 56 67 / 0.55);
   }
   & .step-num {
     color: var(--t);

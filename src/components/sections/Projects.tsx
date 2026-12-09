@@ -100,7 +100,7 @@ export default function Projects() {
                     ref={(el) => {
                       artRefs.current[i] = el;
                     }}
-                    className="relative aspect-[4/5] overflow-hidden rounded-[18px] group-focus-visible:ring-4 group-focus-visible:ring-mostaza"
+                    className="relative aspect-[4/5] overflow-hidden rounded-[18px] group-focus-visible:ring-4 group-focus-visible:ring-aciano"
                     style={{ opacity: active === i ? 0 : 1 }}
                   >
                     <div className="h-full w-full transition-transform duration-700 ease-out group-hover:scale-105 group-focus-visible:scale-105">

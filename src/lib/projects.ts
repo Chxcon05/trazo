@@ -6,6 +6,7 @@ import {
   ArtStripes,
   ArtWaves,
 } from "@/components/sections/ProjectArt";
+import { BRAND } from "@/lib/palette";
 
 // Proyectos de ejemplo (ficticios): cámbialos por los tuyos.
 export type Project = {
@@ -31,8 +32,8 @@ export const PROJECTS: Project[] = [
     kind: "App · Previsión de olas",
     year: "2026",
     Art: ArtWaves,
-    accent: "#2B59C3",
-    accentText: "#FFF8EE",
+    accent: BRAND.aciano,
+    accentText: BRAND.pizarra,
     summary:
       "Una app para surfistas que convierte datos de oleaje, viento y marea en una sola respuesta: cuándo merece la pena meterse al agua.",
     challenge:
@@ -45,7 +46,7 @@ export const PROJECTS: Project[] = [
       { value: "12 s", label: "para decidir si salir" },
     ],
     services: ["Producto", "UX", "Motion", "React Native"],
-    palette: ["#2B59C3", "#F0B429", "#F2EEE3"],
+    palette: [BRAND.aciano, BRAND.arcilla, BRAND.crema],
   },
   {
     slug: "hoja-seca",
@@ -53,8 +54,8 @@ export const PROJECTS: Project[] = [
     kind: "Identidad · Librería",
     year: "2026",
     Art: ArtLetter,
-    accent: "#F0B429",
-    accentText: "#16150F",
+    accent: BRAND.arcilla,
+    accentText: BRAND.crema,
     summary:
       "Identidad y tienda online para una librería de barrio especializada en poesía y ediciones pequeñas.",
     challenge:
@@ -67,7 +68,7 @@ export const PROJECTS: Project[] = [
       { value: "2.100", label: "suscriptores al boletín" },
     ],
     services: ["Identidad", "Web", "E-commerce"],
-    palette: ["#F0B429", "#16150F", "#E4572E"],
+    palette: [BRAND.arcilla, BRAND.crema, BRAND.pizarra],
   },
   {
     slug: "pulso",
@@ -75,8 +76,8 @@ export const PROJECTS: Project[] = [
     kind: "Producto · Finanzas personales",
     year: "2025",
     Art: ArtBars,
-    accent: "#1B998B",
-    accentText: "#FFF8EE",
+    accent: BRAND.acero,
+    accentText: BRAND.pizarra,
     summary:
       "Un panel de finanzas personales que cuenta en qué se va el dinero sin hacer sentir culpable a nadie.",
     challenge:
@@ -89,7 +90,7 @@ export const PROJECTS: Project[] = [
       { value: "3", label: "pantallas principales" },
     ],
     services: ["Producto", "Design system", "Data viz"],
-    palette: ["#1B998B", "#16150F", "#F2EEE3"],
+    palette: [BRAND.acero, BRAND.pizarra, BRAND.crema],
   },
   {
     slug: "casa-alba",
@@ -97,8 +98,8 @@ export const PROJECTS: Project[] = [
     kind: "Web · Hotel rural",
     year: "2025",
     Art: ArtArches,
-    accent: "#E4572E",
-    accentText: "#FFF8EE",
+    accent: BRAND.arcilla,
+    accentText: BRAND.crema,
     summary:
       "Web y sistema de reservas para un hotel rural de seis habitaciones construido en una antigua casa de arcos.",
     challenge:
@@ -111,7 +112,7 @@ export const PROJECTS: Project[] = [
       { value: "3", label: "pasos para reservar" },
     ],
     services: ["Web", "Reservas", "Fotografía"],
-    palette: ["#E4572E", "#2B59C3", "#1B998B"],
+    palette: [BRAND.arcilla, BRAND.acero, BRAND.pizarra, BRAND.aciano],
   },
   {
     slug: "ritmo-norte",
@@ -119,8 +120,8 @@ export const PROJECTS: Project[] = [
     kind: "Campaña · Festival",
     year: "2025",
     Art: ArtStripes,
-    accent: "#16150F",
-    accentText: "#F2EEE3",
+    accent: BRAND.pizarra,
+    accentText: BRAND.crema,
     summary:
       "Campaña visual y web para un festival de música de tres días en la costa norte.",
     challenge:
@@ -133,6 +134,6 @@ export const PROJECTS: Project[] = [
       { value: "24", label: "piezas del sistema" },
     ],
     services: ["Campaña", "Web", "Motion", "Social"],
-    palette: ["#E4572E", "#2B59C3", "#F0B429", "#1B998B"],
+    palette: [BRAND.arcilla, BRAND.aciano, BRAND.crema, BRAND.acero],
   },
 ];

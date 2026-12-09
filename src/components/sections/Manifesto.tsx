@@ -8,7 +8,7 @@ import SectionHead from "./SectionHead";
 const TEXT =
   "No hacemos webs para rellenar un hueco. Trazamos *recorridos:* cada sección lleva a la siguiente, cada animación tiene un *motivo* y cada detalle está ahí porque ayuda a alguien a *decidir.* Menos ruido, más intención.";
 
-const ACCENTS = ["var(--color-tomate)", "var(--color-cobalto)", "var(--color-verde)"];
+const ACCENTS = ["var(--color-arcilla)", "var(--color-aciano)", "var(--color-acero)"];
 
 const WORDS = (() => {
   let accent = 0;

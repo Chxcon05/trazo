@@ -3,6 +3,7 @@
 import { useRef } from "react";
 import { gsap, ScrollTrigger, useGSAP, prefersReducedMotion } from "@/lib/gsap";
 import { LINES } from "@/lib/site";
+import { BRAND } from "@/lib/palette";
 import { cumulative, offset, route, toPath, type P } from "@/lib/metro";
 
 const STROKE = 5;
@@ -186,9 +187,9 @@ export default function MetroLine() {
       ))}
       {/* Tren: cápsula que circula por la punta (solo desde la estación con data-train) */}
       <g ref={trainRef} style={{ opacity: 0, transition: "opacity .3s" }}>
-        <rect x="-30" y="-17" width="60" height="34" rx="17" fill="#16150F" />
+        <rect x="-30" y="-17" width="60" height="34" rx="17" fill={BRAND.pizarra} />
         {LINES.map((l, k) => (
-          <circle key={l.id} cx={-15 + k * 10} cy="0" r="3.6" fill={l.color} />
+          <circle key={l.id} cx={-15 + k * 10} cy="0" r="3.6" fill={l.onDark} />
         ))}
       </g>
     </svg>

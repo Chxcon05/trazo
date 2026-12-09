@@ -4,6 +4,7 @@ import { useCallback, useEffect, useLayoutEffect, useRef } from "react";
 import { AnimatePresence, MotionConfig, animate, motion, useReducedMotion } from "motion/react";
 import { gsap } from "@/lib/gsap";
 import { PROJECTS } from "@/lib/projects";
+import { BRAND } from "@/lib/palette";
 
 const RADIUS = 18; // radio de la ilustración en la tarjeta y en el detalle
 
@@ -254,7 +255,7 @@ export default function ProjectDetail({ index, getOrigin, onChange, onClosed }: 
                       <div key={m.label} className="rounded-[18px] bg-paper-2 p-4">
                         <div
                           className="text-[clamp(26px,3vw,44px)] leading-none font-extrabold tracking-tight"
-                          style={{ color: project.accent === "#16150F" ? "#E4572E" : project.accent }}
+                          style={{ color: project.accent === BRAND.pizarra ? BRAND.arcilla : project.accent }}
                         >
                           {m.value}
                         </div>

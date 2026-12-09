@@ -56,7 +56,7 @@ export default function Process() {
           <p className="hidden items-center gap-3 font-mono text-xs md:ml-auto tracking-[0.2em] text-ink/50 uppercase md:flex">
             <span className="inline-flex h-5 items-center gap-1 rounded-full bg-ink px-2">
               {LINES.map((l) => (
-                <span key={l.id} className="h-1.5 w-1.5 rounded-full" style={{ background: l.color }} />
+                <span key={l.id} className="h-1.5 w-1.5 rounded-full" style={{ background: l.onDark }} />
               ))}
             </span>
             Sigue el tren ↓

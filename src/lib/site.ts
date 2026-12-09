@@ -1,3 +1,5 @@
+import { BRAND } from "@/lib/palette";
+
 // Datos del sitio en un solo lugar: cambia aquí nombre, correo y URL.
 export const SITE = {
   name: "Trazo",
@@ -10,11 +12,13 @@ export const SITE = {
 };
 
 // Las cuatro "líneas de metro": la paleta de acento de todo el sitio.
+// text: color legible encima de la línea · onDark: cómo se pinta sobre fondo pizarra.
+// Aciano y Acero son casi iguales: nunca van seguidas.
 export const LINES = [
-  { id: "L1", name: "Tomate", color: "#E4572E", text: "#FFF8EE" },
-  { id: "L2", name: "Cobalto", color: "#2B59C3", text: "#FFF8EE" },
-  { id: "L3", name: "Mostaza", color: "#F0B429", text: "#16150F" },
-  { id: "L4", name: "Verde", color: "#1B998B", text: "#FFF8EE" },
+  { id: "L1", name: "Arcilla", color: BRAND.arcilla, text: BRAND.crema, onDark: BRAND.arcilla },
+  { id: "L2", name: "Aciano", color: BRAND.aciano, text: BRAND.pizarra, onDark: BRAND.aciano },
+  { id: "L3", name: "Pizarra", color: BRAND.pizarra, text: BRAND.crema, onDark: BRAND.crema },
+  { id: "L4", name: "Acero", color: BRAND.acero, text: BRAND.pizarra, onDark: BRAND.acero },
 ] as const;
 
 export const NAV = [

@@ -111,7 +111,7 @@ export default function Menu() {
         >
           <span className="flex gap-1">
             {LINES.map((l) => (
-              <span key={l.id} className="h-2 w-2 rounded-full" style={{ background: l.color }} />
+              <span key={l.id} className="h-2 w-2 rounded-full" style={{ background: l.onDark }} />
             ))}
           </span>
           <span className="font-mono text-xs tracking-[0.2em] uppercase">
@@ -130,7 +130,7 @@ export default function Menu() {
       >
         <div ref={barsRef} className="absolute inset-x-0 top-0 flex flex-col">
           {LINES.map((l) => (
-            <span key={l.id} className="h-1.5 origin-left" style={{ background: l.color }} />
+            <span key={l.id} className="h-1.5 origin-left" style={{ background: l.onDark }} />
           ))}
         </div>
 
@@ -152,14 +152,14 @@ export default function Menu() {
                       }}
                       className="group flex items-baseline gap-4 py-1 outline-none"
                     >
-                      <span className="font-mono text-xs" style={{ color: line.color }}>
+                      <span className="font-mono text-xs" style={{ color: line.onDark }}>
                         {line.id} · {String(i + 1).padStart(2, "0")}
                       </span>
                       <span className="relative text-[clamp(34px,6vw,76px)] leading-[1.02] font-extrabold tracking-[-0.03em] transition-transform duration-300 group-hover:translate-x-2 group-focus-visible:translate-x-2">
                         {item.label}
                         <span
                           className="absolute -bottom-0.5 left-0 h-[5px] w-full origin-left scale-x-0 rounded-full transition-transform duration-500 ease-out group-hover:scale-x-100 group-focus-visible:scale-x-100"
-                          style={{ background: line.color }}
+                          style={{ background: line.onDark }}
                         />
                       </span>
                     </a>
